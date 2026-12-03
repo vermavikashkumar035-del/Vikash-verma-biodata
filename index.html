@@ -4,94 +4,154 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vikash Verma | Student Profile</title>
+<title>Vikash Verma | VK Profile</title>
+<meta name="description" content="Official personal profile of Vikash Verma, DCA student.">
 <style>
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 body{
- margin:0;
- font-family:Arial,sans-serif;
- background:linear-gradient(135deg,#e8f1ff,#f5f7fb);
- color:#17233c;
+  font-family:Arial,sans-serif;
+  background:#eef3ff;
+  color:#18243b;
+  padding:20px;
 }
-header{
- background:linear-gradient(120deg,#071c42,#1264a3);
- color:white;text-align:center;padding:35px 15px;
+.container{max-width:850px;margin:auto}
+.hero{
+  background:linear-gradient(135deg,#071b49,#1456b8);
+  color:white;text-align:center;padding:35px 20px;
+  border-radius:22px 22px 0 0;
 }
-header h1{margin:0;font-size:30px}
-header p{color:#d6eaff}
+.logo{
+  width:65px;height:65px;border:2px solid white;
+  border-radius:50%;display:grid;place-items:center;
+  margin:0 auto 12px;font-size:27px;font-weight:bold;
+}
+.hero h1{font-size:30px;margin-bottom:8px}
+.hero p{color:#dce8ff}
 .card{
- max-width:650px;margin:25px auto;background:white;
- border-radius:20px;padding:25px;
- box-shadow:0 8px 30px #152d4b20;
- text-align:center;
+  background:white;padding:25px;margin-bottom:18px;
+  box-shadow:0 5px 22px #172b5012;border-radius:16px;
 }
+.profile{text-align:center;margin-top:18px}
 .photo{
- width:155px;height:175px;object-fit:cover;
- border-radius:15px;border:4px solid #e2efff;
- background:#edf2f7;
+  width:190px;height:230px;object-fit:cover;
+  border-radius:16px;border:5px solid #e1ebff;
 }
-.tag{
- display:inline-block;background:#e7f2ff;color:#07549a;
- padding:9px 18px;border-radius:30px;font-weight:bold;
+h2{color:#124a9d;margin-bottom:16px}
+.name{font-size:25px;font-weight:bold;margin:14px 0 5px}
+.tag{color:#2463bb;font-weight:bold}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{
+  background:#f3f6ff;padding:14px;border-radius:10px;
+  overflow-wrap:anywhere;
 }
-.details{text-align:left;margin-top:25px}
-.item{padding:14px 5px;border-bottom:1px solid #e8edf3}
-.item b{color:#31516f}
-.qr{margin:25px auto;width:175px;display:block}
+.item small{display:block;color:#64748b;margin-bottom:6px}
+.item strong{font-size:15px}
+.qr{text-align:center}
+.qr img{width:190px;height:190px;margin:10px auto;display:block}
 button{
- border:0;background:#0866b5;color:white;
- padding:12px 20px;border-radius:9px;
- font-size:15px;cursor:pointer;
+  background:#1555b5;color:white;border:0;
+  padding:13px 20px;border-radius:9px;
+  cursor:pointer;font-weight:bold;margin:6px;
 }
-footer{text-align:center;padding:25px;color:#61738b}
+footer{text-align:center;color:#65748b;padding:18px;font-size:13px}
+@media(max-width:550px){
+  body{padding:10px}
+  .details{grid-template-columns:1fr}
+  .hero h1{font-size:25px}
+}
 </style>
 </head>
 <body>
+<div class="container">
 
-<header>
- <h1>VK | VIKASH VERMA</h1>
- <p>Student Digital Profile</p>
+<header class="hero">
+  <div class="logo">VK</div>
+  <h1>VIKASH VERMA</h1>
+  <p>Student | DCA | Computer Technology Learner</p>
 </header>
 
-<div class="card">
- <img class="photo" src="VK Computer.png"
- alt="Vikash Verma Profile Photo"
- onerror="this.style.display='none'">
+<section class="card profile">
+  <img class="photo" src="profile.png" alt="Vikash Verma"
+       onerror="this.alt='Photo not found - upload profile.png';">
+  <div class="name">Vikash Verma</div>
+  <div class="tag">DCA Student</div>
+  <p style="margin-top:12px;color:#64748b">
+    Welcome to my personal profile website.
+  </p>
+</section>
 
- <h2>Vikash Verma</h2>
- <span class="tag">DCA Student</span>
+<section class="card">
+  <h2>Personal Information</h2>
+  <div class="details">
+    <div class="item">
+      <small>Full Name</small>
+      <strong>Vikash Verma</strong>
+    </div>
+    <div class="item">
+      <small>Course</small>
+      <strong>Diploma in Computer Application (DCA)</strong>
+    </div>
+    <div class="item">
+      <small>Institute</small>
+      <strong>VK Computer Institute</strong>
+    </div>
+    <div class="item">
+      <small>Institute Location</small>
+      <strong>Bhakla Chauraha, Kaiserganj, Bahraich, UP</strong>
+    </div>
+    <div class="item">
+      <small>Area of Interest</small>
+      <strong>Computer Technology</strong>
+    </div>
+    <div class="item">
+      <small>Profile</small>
+      <strong>Student & Technology Learner</strong>
+    </div>
+  </div>
+</section>
 
- <div class="details">
-  <div class="item"><b>Full Name:</b> Vikash Verma</div>
-  <div class="item"><b>Course:</b> Diploma in Computer Application</div>
-  <div class="item"><b>Institute:</b> VK Computer Institute</div>
-  <div class="item"><b>Field:</b> Computer Applications & Technology</div>
-  <div class="item"><b>Profile:</b> Student</div>
- </div>
-
- <h3>My Digital QR Code</h3>
- <p>Scan to view my student profile</p>
- <img class="qr" id="qrcode" alt="Profile QR Code">
- <button onclick="copyLink()">Copy Profile Link</button>
-</div>
+<section class="card qr">
+  <h2>Scan My Profile QR</h2>
+  <p style="color:#64748b">
+    Scan this QR code to open my personal profile.
+  </p>
+  <img id="qrcode" alt="Profile QR Code">
+  <p id="qrstatus" style="font-size:13px;color:#64748b">
+    QR Code loading...
+  </p>
+  <button onclick="copyLink()">Copy Website Link</button>
+</section>
 
 <footer>
- © 2026 VK | Vikash Verma
- <p>Learning Today • Building Tomorrow</p>
+  <strong>VK</strong> | Vikash Verma<br>
+  Personal Profile Website
 </footer>
 
+</div>
+
 <script>
-const profileURL = window.location.href;
-document.getElementById("qrcode").src =
- "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="
- + encodeURIComponent(profileURL);
+const profileURL = window.location.origin + window.location.pathname;
+const qrImage = document.getElementById("qrcode");
+
+qrImage.src =
+  "https://api.qrserver.com/v1/create-qr-code/?size=250x250&data="
+  + encodeURIComponent(profileURL);
+
+qrImage.onload = () => {
+  document.getElementById("qrstatus").textContent =
+    "QR Code is ready!";
+};
+
+qrImage.onerror = () => {
+  document.getElementById("qrstatus").textContent =
+    "QR Code could not load. Please check your internet.";
+};
 
 function copyLink(){
- navigator.clipboard.writeText(profileURL)
- .then(()=>alert("Profile link copied!"))
- .catch(()=>alert("Please copy the website address manually."));
+  navigator.clipboard.writeText(profileURL)
+  .then(() => alert("Website link copied!"))
+  .catch(() => alert("Website link: " + profileURL));
 }
 </script>
-
 </body>
 </html>
